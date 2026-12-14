@@ -11,13 +11,12 @@
 ## `$ ./activity --this-month`
 
 <!--ACTIVITY:START-->
-```text
-alex@github:~$ ./activity --month "November 2026"
-[+] Created 8,045 commits in 71 repositories
-[+] Created 59 repositories
-[+] Opened 0 pull requests
-[+] Opened 0 issues
-alex@github:~$ _
+```diff
+@@ ./activity --month "November 2026" @@
++ Created 8,045 commits in 71 repositories
++ Created 59 repositories
+  Opened 0 pull requests
+  Opened 0 issues
 ```
 <!--ACTIVITY:END-->
 
