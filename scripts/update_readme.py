@@ -54,15 +54,14 @@ def build_block(c, now):
     issues = c["totalIssueContributions"]
     month = now.strftime("%B %Y")
     lines = [
-        f'alex@github:~$ ./activity --month "{month}"',
-        f"[+] Created {commits:,} commits in {repos_with_commits:,} repositories",
-        f"[+] Created {created:,} repositories",
-        f"[+] Opened {prs:,} pull requests",
-        f"[+] Opened {issues:,} issues",
-        f"[i] updated {now.strftime('%Y-%m-%d %H:%M')} UTC",
-        "alex@github:~$ _",
+        f'@@ ./activity --month "{month}" @@',
+        f"+ Created {commits:,} commits in {repos_with_commits:,} repositories",
+        f"+ Created {created:,} repositories",
+        f"  Opened {prs:,} pull requests",
+        f"  Opened {issues:,} issues",
+        f"  updated {now.strftime('%Y-%m-%d %H:%M')} UTC",
     ]
-    return "```text\n" + "\n".join(lines) + "\n```"
+    return "```diff\n" + "\n".join(lines) + "\n```"
 
 
 def main():
