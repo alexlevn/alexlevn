@@ -32,7 +32,6 @@ alex@github:~$ _
 ## `$ ./stats`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alexlevn&show_icons=true&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=b6ffc6" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexlevn&layout=compact&hide_border=true&bg_color=000000&title_color=00ff41&text_color=b6ffc6" />
 </p>
 
